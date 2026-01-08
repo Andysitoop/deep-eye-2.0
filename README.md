@@ -101,7 +101,7 @@ chmod +x scripts/install.sh
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/zakirkun/deep-eye.git
+git clone https://github.com/Andysitoop/deep-eye-2.0.git
 cd deep-eye
 ```
 
